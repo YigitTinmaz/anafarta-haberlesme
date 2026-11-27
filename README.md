@@ -1,8 +1,6 @@
 # ANAFARTA Haberleşme
 
 Bu depo, ANAFARTA uçağının haberleşme kurulumu için Linux'ta gerekenleri anlatır.
-Buradaki anlatım; Terminal'i veya MAVLink'i hiç kullanmamış birinin takip edebilmesi
-için kısa ve basit tutulmuştur.
 
 ## Bu Depoda Ne Var?
 
@@ -10,7 +8,7 @@ Bu sistemde üç ana iş vardır:
 
 1. **MAVLink verisini almak ve yönlendirmek**
 2. **MAVProxy modülünü kurmak**
-3. **Uzaktaki bilgisayarlara güvenli bağlanmak**
+3. **Uçaktaki Jetsona bağlanabilmek**
 
 ANAFARTA kurulumunda kullanılan parçalar:
 
@@ -37,7 +35,7 @@ Dosyaları sistemdeki asıl isimlere göre değiştirmeden kullanma.
 
 ## İlk Kurulumda Değiştirilmesi Gerekenler
 
-Her komut çalışmayabilir. Önce şu bilgilerin sende olduğunu kontrol et:
+Her komut çalışmayabilir. Önce bu bilgileri değiştirmek gerekir:
 
 - USB cihazının gerçek yolu
 - Seri portun baud hızı
