@@ -1,0 +1,79 @@
+{
+  "target": {
+    "host": "192.168.1.60",
+    "port": 14660
+  },
+  "period_s": 1.0,
+  "window_s": 5.0,
+  "down_after_s": 3.0,
+  "rf_stale_s": 3.0,
+  "quality": {
+    "weights": {
+      "loss": 0.4,
+      "freshness": 0.2,
+      "delay": 0.2,
+      "rate": 0.15,
+      "signal": 0.05
+    },
+    "limits": {
+      "loss_bad_pct": 25.0,
+      "stale_bad_s": 3.0,
+      "delay_bad_ms": 1000.0,
+      "rssi_good_dbm": -55.0,
+      "rssi_bad_dbm": -100.0
+    }
+  },
+  "links": [
+    {
+      "id": "Ubiquiti",
+      "display_name": "Ubiquiti",
+      "mavproxy_label": "Ubiquiti",
+      "aliases": [
+        "UBIQUITI",
+        "15001"
+      ]
+    },
+    {
+      "id": "RFD900x",
+      "display_name": "RFD900x",
+      "mavproxy_label": "RFD900x",
+      "aliases": [
+        "RFD",
+        "RFD900",
+        "RFD900X",
+        "FTDI"
+      ]
+    },
+    {
+      "id": "4G",
+      "display_name": "4G",
+      "mavproxy_label": "4G",
+      "aliases": [
+        "4G",
+        "15002",
+        "4G_DONGLE"
+      ]
+    },
+    {
+      "id": "CUAV_P8",
+      "display_name": "CUAV P8",
+      "mavproxy_label": "CUAV_P8",
+      "aliases": [
+        "P8",
+        "CUAV",
+        "CUAV P8",
+        "CUAV_P8"
+      ]
+    },
+    {
+      "id": "ELRS",
+      "display_name": "ELRS",
+      "mavproxy_label": "ELRS",
+      "aliases": [
+        "ELRS",
+        "EXPRESSLRS",
+        "10000"
+      ]
+    }
+  ]
+}

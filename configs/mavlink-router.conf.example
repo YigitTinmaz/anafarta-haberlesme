@@ -1,0 +1,18 @@
+[General]
+# MAVLink sürüm 2 paket formatını kabul eder.
+MavlinkVersion=2
+
+[UdpEndpoint from_mavproxy]
+Mode=Server
+Address=0.0.0.0
+Port=14600
+AllowSrcSysOut=1
+
+[UartEndpoint tracker]
+Device=/dev/serial/by-id/<TRACKER_SERIAL_DEVICE>
+Baud=57600
+
+[UdpEndpoint tracker_gcs]
+Mode=normal
+Address=192.168.1.131
+Port=14570

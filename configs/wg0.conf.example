@@ -1,0 +1,31 @@
+[Interface]
+Address = 10.8.0.1/24
+ListenPort = 51820
+PrivateKey = <SUNUCU_PRIVATE_KEY>
+
+PostUp = iptables -I INPUT -p udp --dport 51820 -j ACCEPT
+PostUp = iptables -A FORWARD -i wg0 -j ACCEPT
+PostUp = iptables -A FORWARD -i eno1 -o wg0 -j ACCEPT
+PostUp = iptables -t nat -A POSTROUTING -o eno1 -j MASQUERADE
+PostDown = iptables -D INPUT -p udp --dport 51820 -j ACCEPT
+PostDown = iptables -D FORWARD -i wg0 -j ACCEPT
+PostDown = iptables -D FORWARD -i eno1 -o wg0 -j ACCEPT
+PostDown = iptables -t nat -D POSTROUTING -o eno1 -j MASQUERADE
+
+[Peer]
+# Jetson-Super
+PublicKey = <JETSON_SUPER_PUBLIC_KEY>
+PresharedKey = <JETSON_SUPER_PRESHARED_KEY>
+AllowedIPs = 10.8.0.2/32,fd42:42:42::2/128
+
+[Peer]
+# RPi5
+PublicKey = <RPI5_PUBLIC_KEY>
+PresharedKey = <RPI5_PRESHARED_KEY>
+AllowedIPs = 10.8.0.5/32
+
+[Peer]
+# Jetson-NX
+PublicKey = <JETSON_NX_PUBLIC_KEY>
+PresharedKey = <JETSON_NX_PRESHARED_KEY>
+AllowedIPs = 10.8.0.6/32,fd42:42:42::6/128
